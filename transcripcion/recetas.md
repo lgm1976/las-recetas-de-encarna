@@ -108,7 +108,7 @@ P. D.: El aceite de la lata de anchoas se tira.
 2. Se hace una bechamel con el aceite, la harina y medio vaso de leche, sal y pimienta. Lo retiramos del fuego y le agregamos el picado de jamón.
 3. Lo mezclamos muy bien y listo para ponerlo en los canapés.
 
-### Crema de cagrejos
+### Crema de cangrejos
 
 **Ingredientes**
 - 1 kg de cangrejos de mar
@@ -155,7 +155,7 @@ P. D.: Si nos parece que queda algo de cáscara, lo pasamos por un colador de ve
 - 1 cebolla
 - 1 berenjena
 - 1 diente de ajo
-- 2 trozos de bacalado desalado
+- 2 trozos de bacalao desalado
 
 **Modo de hacerlo**
 1. Se pone todo en una bandeja y lo metemos al horno 6 o 7 minutos.
@@ -499,7 +499,7 @@ P. D.: Este caldo podemos recogerlo; puede servir para paella, carne con patatas
 **Modo de hacerlo**
 1. Freímos la cebolla y los ajos, luego el puerro. Cuando esté frito, ponemos el tomate y el pimiento y el vino y sal.
 2. Lo ponemos todo esto en la cazuela de barro que lo vamos a cocer.
-3. Colocamos el bacalado crudo y con la piel para abajo, y que cueza muy lento, moviendo la cazuela de vez en cuando para que no se pegue.
+3. Colocamos el bacalao crudo y con la piel para abajo, y que cueza muy lento, moviendo la cazuela de vez en cuando para que no se pegue.
 4. Tiempo de cocción: 10 minutos.
 
 P. D.: Para hacer este guiso, el bacalao tiene que estar en remojo 48 horas antes, cambiándole el agua 7 u 8 veces.
@@ -523,7 +523,7 @@ P. D.: Para hacer este guiso, el bacalao tiene que estar en remojo 48 horas ante
 4. Refreímos las gambas y las colocamos por encima de las truchas.
 5. Colamos las cabezas de las gambas, les ponemos una cucharada de harina para que espese un poquito, lo ponemos encima de las truchas y listas para comer.
 
-Este guiso sirve para la palometa o mero o bacalado.
+Este guiso sirve para la palometa o mero o bacalao.
 
 ### Salmón a la sidra
 
@@ -760,7 +760,7 @@ Este mismo guiso podemos hacerlo con cordero o conejo.
 2. Quitamos el aceite sobrante de la sartén; solamente dejamos un poquito para la salsa.
 3. Agregamos a la sartén el zumo de las naranjas y el limón, la pimienta y el vino. Lo ponemos otra vez al fuego para que se refría con los ingredientes que hemos dicho, y listas para comer.
 
-### Gallina en peritoria
+### Gallina en pepitoria
 
 **Ingredientes**
 - Una gallina hecha trozos, bien limpia
@@ -846,7 +846,7 @@ Es un poco complicado de hacer, pero es un plato muy completo. Se puede guardar 
 3. Lo ponemos en una fuente llana, y cuando se enfríe podemos empezar a hacer croquetas.
 4. Batimos los huevos. Cogemos trocitos de pasta pequeños, los pasamos por el huevo y después por la miga de pan, y ya están listos para freír.
 
-Podemos hacerlas de distintos gustos, sustituyendo la carne por bonito, bacalado, pollo o jamón.
+Podemos hacerlas de distintos gustos, sustituyendo la carne por bonito, bacalao, pollo o jamón.
 
 ### Carne en salsa
 
@@ -967,7 +967,7 @@ P. D.: Si el melocotón es de bote, podemos poner un poco de almíbar. También 
 3. Cuando la leche esté a punto de hervir, agregamos la taza sin dejar de remover hasta que espese.
 4. Lo ponemos en recipientes pequeños y ponemos por encima una galleta o un poquito de canela.
 
-### Amus de café al wisqui
+### Mousse de café al wisqui
 
 **Ingredientes**
 - 4 huevos
@@ -986,7 +986,7 @@ P. D.: Si el melocotón es de bote, podemos poner un poco de almíbar. También 
 
 (Es un helado muy rico.)
 
-### Amus de chocolate
+### Mousse de chocolate
 
 **Ingredientes**
 - 6 huevos
