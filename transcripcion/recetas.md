@@ -591,22 +591,21 @@ Este guiso sirve para la palometa o mero o bacalao.
 ### Pulpo
 
 **Ingredientes**
-- [?] kg de pulpo
-- [?] cebolla, aceite
-- [?] hojas de laurel
+- 1 kg de pulpo
+- 1 cebolla, aceite
+- 4 hojas de laurel
 - 1 tomate, pimentón
 - 1 pimiento rojo y verde
 - 1 cebolla, aceite, sal, vinagre
 
 **Modo de hacerlo**
-1. Ponemos en la olla exprés [?] laurel, sal y una cebolla troceada.
-2. Cuando [?] a hervir el agua, metemos el pulpo [?] minuto, hasta que empiece a hervir. Lo [?] de nuevo, y cuando rompa a hervir [?] el agua, lo metemos y lo sacamos hasta [?] veces (es para que el pulpo salga tierno).
-3. [?] el pulpo 20 o 25 minutos, hasta que [?] tierno.
-4. [?] troceamos y lo ponemos en una fuente.
-5. [?] una vinagreta: picamos pimiento [?] y rojo, cebolla, tomate natural. [?] una taza ponemos una cucharada [?] aceite, vinagre y sal y pimentón, lo [?] muy bien. Cuando esté todo bien [?] agregamos los ingredientes [?] dijimos, y a su vez lo mezclamos [?] pulpo que tenemos ya cortado.
+1. Ponemos en la olla exprés agua, laurel, sal y una cebolla troceada.
+2. Cuando rompa a hervir el agua, metemos el pulpo unos minuto, hasta que empiece a hervir. Lo sacamos de nuevo, y cuando rompa a hervir otra vez el agua, lo metemos y lo sacamos hasta tres veces (es para que el pulpo salga tierno).
+3. Cocemos el pulpo 20 o 25 minutos, hasta que esté tierno.
+4. Lo troceamos y lo ponemos en una fuente plana.
+5. Hacemos una vinagreta: picamos pimiento verde y rojo, cebolla, tomate natural. En una taza ponemos una cucharada de aceite, vinagre y sal y pimentón, lo movemos muy bien. Cuando esté todo bien mezclado agregamos los ingredientes que antes dijimos, y a su vez lo mezclamos con el pulpo que tenemos ya cortado.
 
-*Nota:* En la foto falta el borde izquierdo de la página, por eso hay palabras sin leer [?].
-
+El caldo de cocer el pulpo es un excelente caldo para cocer patatas o para sopa o paella.
 
 ## Bebidas
 
