@@ -811,7 +811,7 @@ Es un poco complicado de hacer, pero es un plato muy completo. Se puede guardar 
 
 **Modo de hacerlo**
 1. Se refríe la cebolla y la zanahoria. Cuando esté ya frita, se agrega la manzana en cuadritos, la sal y todas las hierbas aromáticas.
-2. Agregamos también las codornices y las tapamos [?], las pasamos [?] por los dos lados sin que se quemen.
+2. Agregamos también las codornices y las tapamos, las pasamos por los dos lados sin que se quemen.
 3. Ponemos el vino y lo dejamos cocer cinco minutos para que se queme el alcohol. Le agregamos un vaso de agua, el azafrán, y lo probamos de sal.
 4. Tapamos la olla exprés y lo dejamos cocer 6 o 7 minutos. Si lo cocemos en cacerola, unos 15 minutos, vigilando el caldo, no se quemen.
 
@@ -837,7 +837,7 @@ Es un poco complicado de hacer, pero es un plato muy completo. Se puede guardar 
 - 3 o 4 cucharadas de harina
 - Sal, perejil, nuez moscada
 - 1/4 de leche
-- Pan reguelo [?]
+- Pan rallado
 - 2 huevos
 
 **Modo de hacerlo**
