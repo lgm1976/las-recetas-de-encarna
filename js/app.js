@@ -154,7 +154,7 @@
 
   async function iniciar() {
     try {
-      const resp = await fetch("data/recetas.json", { cache: "no-cache" });
+      const resp = await fetch("data/recetas.json?t=" + Date.now(), { cache: "no-store" });
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       recetas = await resp.json();
     } catch (err) {
