@@ -29,7 +29,8 @@
     const visibles = recetas.filter((r) => {
       if (filtroActivo !== "Todas" && r.seccion !== filtroActivo) return false;
       if (!q) return true;
-      const texto = normalizar([r.titulo, r.seccion, ...r.ingredientes, ...r.pasos.map((p) => p.texto || "")].join(" "));
+      // Las notas también cuentan: ahí Encarna apunta variantes («podemos hacerlo con cordero o conejo»).
+      const texto = normalizar([r.titulo, r.seccion, ...r.ingredientes, ...r.pasos.map((p) => p.texto || ""), ...r.notas].join(" "));
       return texto.includes(q);
     });
 
@@ -49,7 +50,7 @@
         })
         .join("");
     } else {
-      cuerpo = `<div class="rejilla">${visibles.map(tarjeta).join("")}</div>`;
+      cuerpo = `<div class="rejilla">${visibles.map((r) => tarjeta(r, q)).join("")}</div>`;
     }
 
     main.innerHTML = `
@@ -78,11 +79,22 @@
     );
   }
 
-  function tarjeta(r) {
+  // Si la búsqueda solo aparece en una nota de Encarna (p. ej. una variante con otro
+  // ingrediente), se enseña esa nota en la tarjeta para que se vea por qué sale la receta.
+  function notaCoincidente(r, q) {
+    if (!q) return "";
+    const resto = normalizar([r.titulo, r.seccion, ...r.ingredientes, ...r.pasos.map((p) => p.texto || "")].join(" "));
+    if (resto.includes(q)) return "";
+    return r.notas.find((n) => normalizar(n).includes(q)) || "";
+  }
+
+  function tarjeta(r, q) {
+    const nota = notaCoincidente(r, q);
     return `<a class="tarjeta" href="#${idDe(r)}">
       <span class="tarjeta-seccion">${escapar(r.seccion)}</span>
       <h3 class="tarjeta-titulo">${conDudas(r.titulo)}</h3>
       <p class="tarjeta-resumen">${conDudas(resumen(r))}</p>
+      ${nota ? `<p class="tarjeta-nota">${conDudas(nota)}</p>` : ""}
     </a>`;
   }
 
