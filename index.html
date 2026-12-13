@@ -5,19 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Las Recetas de Encarna</title>
   <meta name="description" content="El recetario familiar de Encarna, transcrito a texto a partir de sus páginas manuscritas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-  <header class="cabecera">
-    <a href="#" class="marca" id="inicio">
-      <span class="marca-titulo">Las Recetas de Encarna</span>
-      <span class="marca-sub">Recetario familiar</span>
-    </a>
-  </header>
+  <div class="hoja">
+    <div class="vichy" aria-hidden="true"></div>
+    <div class="papel">
+      <header class="cabecera">
+        <a href="#" class="marca" id="inicio">
+          <span class="marca-sub">Recetario familiar</span>
+          <span class="marca-titulo">Las Recetas de Encarna</span>
+        </a>
+      </header>
 
-  <main id="contenido" class="contenido" tabindex="-1">
-    <p class="cargando" id="cargando">Cargando recetas…</p>
-  </main>
+      <main id="contenido" class="contenido" tabindex="-1">
+        <p class="cargando" id="cargando">Cargando recetas…</p>
+      </main>
+    </div>
+    <div class="vichy vichy-pie" aria-hidden="true"></div>
+  </div>
 
   <footer class="pie">
     <p>Transcripción de las páginas manuscritas del recetario. Las palabras marcadas con <span class="duda-ejemplo">[?]</span> no se leen con seguridad.</p>

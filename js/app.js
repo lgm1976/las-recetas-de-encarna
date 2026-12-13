@@ -92,7 +92,7 @@
       : "";
 
     const pasos = r.pasos.length
-      ? `<h2>Preparación</h2><ol class="pasos">${r.pasos
+      ? `<h2>Cómo se hace</h2><ol class="pasos">${r.pasos
           .map((p) => (p.subtitulo ? `<li class="subtitulo-paso">${conDudas(p.subtitulo)}</li>` : `<li>${conDudas(p.texto)}</li>`))
           .join("")}</ol>`
       : "";
@@ -102,13 +102,14 @@
       : "";
 
     main.innerHTML = `
-      <a class="volver" href="#">← Volver al recetario</a>
+      <a class="volver" href="#">← Volver al índice</a>
       <article class="ficha">
         <p class="ficha-seccion">${escapar(r.seccion)}</p>
         <h1 class="ficha-titulo">${conDudas(r.titulo)}</h1>
         ${ingredientes}
         ${pasos}
         ${notas}
+        <p class="firma"><span>— Encarna</span></p>
         <div class="acciones">
           <button class="boton" type="button" id="imprimir">Imprimir esta receta</button>
         </div>
