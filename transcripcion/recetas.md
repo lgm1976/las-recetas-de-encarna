@@ -360,17 +360,17 @@ Fuente: fotos de las páginas del recetario. Las palabras con [?] no se leen con
 **Ingredientes**
 - 1 kg de patatas
 - 1 puñado de arroz
-- 1 cebolla
-- Sal y una pizca de pimentón
+- 1/2 cebolla
+- Sal, una pizca de pimentón y pimienta
 - 1 pimiento rojo o verde
 - 2 hojas de laurel
-- 3 cucharadas de aceite de oliva
-- 1/2 kg de costillas de cerdo [?]
+- 3 cucharadas de aceite
+- 1/2 kg de costillas de cerdo
 
 **Modo de hacerlo**
-1. En una cacerola refreímos la cebolla. Añadimos las costillas, y cuando estén fritas, añadimos el pimiento y el laurel.
-2. Cuando esté refrito, añadimos un poco de agua, la sal y dejamos cocer unos minutos.
-3. Añadimos el arroz y las patatas peladas y troceadas. Lo dejamos cocer hasta que la patata esté tierna y el arroz cocido. Lo apartamos del fuego y lo dejamos reposar. [?]
+1. En una cacerola refreímos la cebolla, el laurel y el pimentón. Agregamos las costillas para que se refrían y agregamos la sal y la pimienta.
+2. Cuando esté refrito, agregamos un poco de agua y el pimiento, lo probamos de sal y lo dejamos cocer media hora, hasta que estén tiernas las costillas.
+3. Agregamos al guiso las patatas en rodajas y el arroz. Cuando esté cocido, lo apartamos del fuego y listo para comer.
 
 
 ## Verduras y patatas
