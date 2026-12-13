@@ -337,20 +337,20 @@ Fuente: fotos de las páginas del recetario. Las palabras con [?] no se leen con
 ### Caldo gallego
 
 **Ingredientes**
-- 1/2 kg de patatas
-- 1 puñado de judías blancas
-- 1 cebolleta
-- 1 trozo de jamón
-- 1 chorizo
-- 1/2 kg de berzas [?] (o espinacas)
+- 1/2 repollo
+- 1 hueso de jamón
+- 1 hueso de espinazo
+- 1/4 de tocino saladillo
+- Un puñado de judías blancas
+- Un chorizito
 - Sal
+- Una patata
 
 **Modo de hacerlo**
-1. Ponemos las judías en remojo la noche anterior. Al día siguiente, las ponemos en la olla exprés con todos los ingredientes escurridos, el trozo de jamón y el chorizo. Lo dejamos cocer a fuego lento durante una hora, vigilando que haya agua suficiente.
-2. Cuando estén casi cocidas, las patatas las añadimos y lo dejamos cocer hasta que estén tiernas.
-3. Lo servimos, con unas hojas de berza o espinaca cocidas aparte. [?]
-
-*Nota:* Las palabras de la parte final de la receta no se leen con seguridad. [?]
+1. Ponemos las judías en remojo la noche anterior.
+2. Ponemos en la olla exprés las judías, el hueso de jamón, espinazo, el tocino y el chorizo. Lo dejamos cocer media hora.
+3. Lo retiramos del fuego y añadimos la patata hecha en cachitos y el repollo picado. Lo probamos de sal; si está soso, añadimos un poquito.
+4. Lo ponemos otra vez al fuego, que cueza 5 minutos, y listo para comer.
 
 
 ## Arroces
