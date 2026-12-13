@@ -1,6 +1,6 @@
 # Las Recetas de Encarna
 
-Web sencilla y responsive con el recetario familiar de Encarna. Todo el texto proviene de la transcripción de sus páginas manuscritas. No se publican fotografías.
+Web sencilla y responsive con el recetario familiar de Encarna. Todo el texto proviene de la transcripción de sus páginas manuscritas. No se publican las fotografías del recetario.
 
 ## Estructura
 
@@ -21,6 +21,12 @@ Web sencilla y responsive con el recetario familiar de Encarna. Todo el texto pr
    ```
 
 3. Haz commit de los dos archivos y publícalos.
+
+## Imagen de una receta
+
+Cada receta puede llevar una imagen del plato. Se guarda en `img/recetas/` con el nombre de la receta en minúsculas, sin tildes y con guiones, en formato JPG. Por ejemplo, «Paté de morcilla» es `img/recetas/pate-de-morcilla.jpg`. El nombre coincide con el final de la dirección de la receta en la web (`#pate-de-morcilla`). Conviene reducirla antes a unos 1200 píxeles de ancho.
+
+Si la imagen existe, aparece en la ficha como una foto pegada junto a los ingredientes; en el móvil, debajo del título. No sale al imprimir.
 
 ## Marcas de duda
 

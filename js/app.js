@@ -106,6 +106,7 @@
       <article class="ficha">
         <p class="ficha-seccion">${escapar(r.seccion)}</p>
         <h1 class="ficha-titulo">${conDudas(r.titulo)}</h1>
+        <figure class="ilus" id="ilus" hidden></figure>
         ${ingredientes}
         ${pasos}
         ${notas}
@@ -116,7 +117,23 @@
       </article>`;
 
     document.getElementById("imprimir").addEventListener("click", () => window.print());
+    ponerImagen(r);
     document.title = `${r.titulo} · Las Recetas de Encarna`;
+  }
+
+  // Si existe img/recetas/<id-de-la-receta>.jpg, se muestra como una foto pegada en la hoja.
+  function ponerImagen(r) {
+    const marco = document.getElementById("ilus");
+    const img = new Image();
+    img.alt = r.titulo;
+    img.decoding = "async";
+    img.addEventListener("load", () => {
+      if (!marco.isConnected) return;
+      marco.appendChild(img);
+      marco.hidden = false;
+    });
+    img.addEventListener("error", () => marco.remove());
+    img.src = `img/recetas/${idDe(r)}.jpg`;
   }
 
   function enrutar() {

@@ -214,6 +214,30 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   color: var(--rojo);
   margin: 22px 0 8px;
 }
+/* Imagen de la receta: una foto pegada con celo en la hoja */
+.ilus {
+  float: right;
+  width: 44%;
+  margin: 6px 0 18px 26px;
+  background: #fff;
+  padding: 12px;
+  box-shadow: 0 6px 16px rgba(18, 40, 90, 0.22);
+  transform: rotate(2deg);
+  position: relative;
+}
+.ilus::before, .ilus::after {
+  content: "";
+  position: absolute;
+  top: -14px;
+  width: 90px;
+  height: 28px;
+  background: rgba(226, 160, 63, 0.55);
+}
+.ilus::before { left: -18px; transform: rotate(-32deg); }
+.ilus::after { right: -18px; transform: rotate(32deg); }
+.ilus img { display: block; width: 100%; height: auto; }
+.ficha::after { content: ""; display: block; clear: both; }
+
 .ingredientes {
   margin: 0;
   padding-left: 26px;
@@ -337,11 +361,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .ingredientes, .pasos { font-size: 20px; }
   .pasos li { padding-left: 44px; }
   .grupo-titulo { font-size: 40px; }
+  .ilus { float: none; width: auto; margin: 18px 6px 22px; transform: rotate(1.2deg); }
 }
 
 /* Impresión: solo la receta, en blanco y negro */
 @media print {
-  .vichy, .cabecera, .barra, .volver, .acciones, .pie { display: none !important; }
+  .vichy, .cabecera, .barra, .volver, .acciones, .pie, .ilus { display: none !important; }
   body { background: #fff; padding: 0; color: #000; }
   .hoja { box-shadow: none; max-width: none; border-radius: 0; }
   .papel { background: #fff; padding: 0; }
