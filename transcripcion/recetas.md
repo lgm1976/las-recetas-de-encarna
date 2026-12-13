@@ -1,6 +1,6 @@
 # Las Recetas de Encarna: transcripción
 
-Fuente: fotos de las páginas del recetario. Las palabras con [?] no se leen con seguridad. Se respetan las palabras y la forma de escribir de Encarna.
+Fuente: fotos de las páginas del recetario. Se respetan las palabras y la forma de escribir de Encarna.
 
 
 
