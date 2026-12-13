@@ -420,7 +420,7 @@ P. D.: Este caldo podemos recogerlo; puede servir para paella, carne con patatas
 ### Sopa de pescado de domingo
 
 **Ingredientes**
-- 1/4 de cangrio
+- 1/4 de congrio
 - 1/4 de mejillones
 - 1/4 de gambas, 2 orejas de merluza
 - 1/4 de chirlos
@@ -431,10 +431,10 @@ P. D.: Este caldo podemos recogerlo; puede servir para paella, carne con patatas
 
 **Modo de hacerlo**
 1. Se refríe la cebolla, el puerro y el tomate y lo dejamos apartado.
-2. En otra cazuela ponemos el cangrio, las orejas y las raspas del pescado. Lo dejamos cocer cinco minutos y lo retiramos del fuego para que se enfríe.
+2. En otra cazuela ponemos el congrio, las orejas y las raspas del pescado. Lo dejamos cocer cinco minutos y lo retiramos del fuego para que se enfríe.
 3. Pelamos las gambas. Las gambas las reservamos, y las cabezas las refreímos con un ajo, le agregamos agua y lo dejamos cocer cinco minutos. Colamos el caldo.
 4. Cocemos al vapor los mejillones y reservamos los mejillones. Hacemos lo mismo con los chirlos.
-5. Limpiamos lo aprovechable del cangrio y las orejas y lo agregamos al primer refrito, y también el caldo colado junto con el de las gambas y mejillones.
+5. Limpiamos lo aprovechable del congrio y las orejas y lo agregamos al primer refrito, y también el caldo colado junto con el de las gambas y mejillones.
 6. Cocemos los fideos en ese caldo. Cuando estén hechos, se agregan las gambas, mejillones y chirlos y el huevo picado.
 
 «Si lo cueces mucho, se encogen y pierden sabor.»
