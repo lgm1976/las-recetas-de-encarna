@@ -173,7 +173,7 @@ P. D.: Si nos parece que queda algo de cáscara, lo pasamos por un colador de ve
 - 1 trocito de queso fresco
 
 **Modo de hacerlo**
-1. Guisamos [?] la lechuga echa trozos y lavada [?] y el tomate, y luego colocamos todos los ingredientes de forma decorativa.
+1. Guisamos la lechuga hecha trozos y lavada y el tomate, y luego colocamos todos los ingredientes de forma decorativa.
 
 «Recuerda»: las cosas bien colocadas y presentadas con gracia saben mejor.
 
@@ -603,7 +603,7 @@ Este guiso sirve para la palometa o mero o bacalao.
 2. Cuando [?] a hervir el agua, metemos el pulpo [?] minuto, hasta que empiece a hervir. Lo [?] de nuevo, y cuando rompa a hervir [?] el agua, lo metemos y lo sacamos hasta [?] veces (es para que el pulpo salga tierno).
 3. [?] el pulpo 20 o 25 minutos, hasta que [?] tierno.
 4. [?] troceamos y lo ponemos en una fuente.
-5. [?] una vinagreta: picamos pimiento [?] y rojo, cebolla, tomate natural. [?] una taza ponemos una cucharada [?] aceite, vinagre y sal y pimentón, lo [?] muy bien. Cuando esté todo bien [?] agregamos los ingredientes [?] dijimos, y a su vez lo mezclamos [?] pulpo que tenemos ya cortado [?].
+5. [?] una vinagreta: picamos pimiento [?] y rojo, cebolla, tomate natural. [?] una taza ponemos una cucharada [?] aceite, vinagre y sal y pimentón, lo [?] muy bien. Cuando esté todo bien [?] agregamos los ingredientes [?] dijimos, y a su vez lo mezclamos [?] pulpo que tenemos ya cortado.
 
 *Nota:* En la foto falta el borde izquierdo de la página, por eso hay palabras sin leer [?].
 
