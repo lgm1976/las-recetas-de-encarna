@@ -26,16 +26,34 @@ La web es una página estática que se publica con GitHub Pages desde la rama `m
 
 ### Corregir una receta
 
-1. Abre `transcripcion/recetas.md` y cambia lo que haga falta. Respeta el formato de las demás: `### Título`, luego `**Ingredientes**` con una línea por ingrediente empezando por guion, y `**Modo de hacerlo**` con los pasos numerados.
-2. Regenera los datos:
+Todas las recetas están escritas en un único archivo de texto, `transcripcion/recetas.md`. Para corregir una, basta con cambiar ese texto. La web no lee ese archivo directamente, así que después hay que actualizar una copia que sí lee. En la práctica son tres pasos:
+
+1. **Cambiar el texto.** Abre `transcripcion/recetas.md`, busca la receta por su nombre y corrige lo que haga falta. Fíjate en cómo están escritas las demás y hazlo igual. Por ejemplo:
+
+   ```
+   ### Arroz con leche
+
+   **Ingredientes**
+   - 1 l de leche
+   - 2 tazas de arroz
+   - ...
+
+   **Modo de hacerlo**
+   1. Ponemos la leche al fuego con la cáscara de limón y la sal...
+   2. Cuando empiece a cocer otra vez...
+   ```
+
+   Las almohadillas (`###`) marcan el nombre de la receta, los guiones cada ingrediente y los números cada paso.
+
+2. **Actualizar la copia que lee la web.** Desde la carpeta del proyecto, ejecuta esta orden (hace falta tener Python instalado):
 
    ```bash
    python3 scripts/generar_datos.py
    ```
 
-3. Sube los dos archivos (`recetas.md` y `recetas.json`) a `main`. En un par de minutos el cambio aparece en la web.
+   Rehace el archivo `data/recetas.json` con el texto nuevo.
 
-Si algo no se lee bien en el cuaderno, márcalo con `[?]` en lugar de adivinarlo. La web lo resalta para que se revise.
+3. **Publicar.** Sube a GitHub los dos archivos que han cambiado, `recetas.md` y `recetas.json`. En un par de minutos la web muestra la receta corregida.
 
 ### Añadir o cambiar la foto de un plato
 
