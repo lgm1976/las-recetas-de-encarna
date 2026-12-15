@@ -1,37 +1,44 @@
 # Las Recetas de Encarna
 
-Web sencilla y responsive con el recetario familiar de Encarna. Todo el texto proviene de la transcripción de sus páginas manuscritas. No se publican las fotografías del recetario.
+**👉 [Ver el recetario](https://lgm1976.github.io/las-recetas-de-encarna/)**
 
-## Estructura
+Encarna tiene un cuaderno donde ha ido apuntando a mano sus recetas: el caldo gallego, la fabada, las croquetas, el arroz con leche y muchas más. Lo hemos pasado a limpio para que toda la familia pueda tenerlas a mano en el móvil o en el ordenador, y para que no se pierdan.
 
-- `index.html`: página principal (la carga la aplicación de `js/app.js`).
-- `css/estilo.css`: diseño, pensado para lectura cómoda en móvil, tableta y ordenador, con letra grande.
-- `js/app.js`: índice por secciones, búsqueda, filtros y ficha de cada receta.
-- `data/recetas.json`: recetas en formato de datos. Se genera automáticamente.
-- `transcripcion/recetas.md`: texto original de la transcripción, fuente de los datos.
-- `scripts/generar_datos.py`: convierte la transcripción en `data/recetas.json`.
+Son 84 recetas, ordenadas en 12 secciones (entrantes, ensaladas, sopas y potajes, arroces, carnes, pescados, postres…). En la web se pueden buscar por nombre o por ingrediente, y cada receta se puede imprimir.
 
-## Cómo corregir una receta
+Hemos copiado las recetas tal y como las escribió ella, con sus cantidades y sus palabras. Solo hemos corregido alguna tilde y alguna falta de ortografía. Las fotos de los platos son solo de ejemplo; las páginas del cuaderno no se publican.
 
-1. Edita la receta en `transcripcion/recetas.md`. Mantén el formato: `### Título`, `**Ingredientes**` con guiones, `**Modo de hacerlo**` con pasos numerados.
+Si ves algo que no cuadra con lo que recuerdas, avísanos.
+
+---
+
+## Para quien mantiene la web
+
+La web es una página estática que se publica con GitHub Pages desde la rama `main`. No hace falta instalar nada para verla.
+
+### Dónde está cada cosa
+
+- `transcripcion/recetas.md`: el texto de las recetas. Es lo único que hay que tocar para corregirlas.
+- `data/recetas.json`: las mismas recetas en el formato que lee la web. Se genera solo, no se edita a mano.
+- `scripts/generar_datos.py`: el programa que crea `data/recetas.json` a partir del texto.
+- `index.html`, `css/estilo.css` y `js/app.js`: la web en sí.
+- `img/recetas/`: las fotos de los platos.
+
+### Corregir una receta
+
+1. Abre `transcripcion/recetas.md` y cambia lo que haga falta. Respeta el formato de las demás: `### Título`, luego `**Ingredientes**` con una línea por ingrediente empezando por guion, y `**Modo de hacerlo**` con los pasos numerados.
 2. Regenera los datos:
 
    ```bash
    python3 scripts/generar_datos.py
    ```
 
-3. Haz commit de los dos archivos y publícalos.
+3. Sube los dos archivos (`recetas.md` y `recetas.json`) a `main`. En un par de minutos el cambio aparece en la web.
 
-## Imagen de una receta
+Si algo no se lee bien en el cuaderno, márcalo con `[?]` en lugar de adivinarlo. La web lo resalta para que se revise.
 
-Cada receta puede llevar una imagen del plato. Se guarda en `img/recetas/` con el nombre de la receta en minúsculas, sin tildes y con guiones, en formato JPG. Por ejemplo, «Paté de morcilla» es `img/recetas/pate-de-morcilla.jpg`. El nombre coincide con el final de la dirección de la receta en la web (`#pate-de-morcilla`). Conviene reducirla antes a unos 1200 píxeles de ancho.
+### Añadir o cambiar la foto de un plato
 
-Si la imagen existe, aparece en la ficha como una foto pegada junto a los ingredientes; en el móvil, debajo del título. No sale al imprimir.
+Guarda la foto en `img/recetas/` en formato JPG, con el nombre de la receta en minúsculas, sin tildes y con guiones. Por ejemplo, «Paté de morcilla» se llama `pate-de-morcilla.jpg`, igual que el final de su dirección en la web (`#pate-de-morcilla`). Mejor si no pasa de unos 1200 píxeles de ancho.
 
-## Marcas de duda
-
-Las palabras o frases que no se leen con seguridad en la fotografía aparecen marcadas con `[?]`. Están resaltadas en la web para que se revisen.
-
-## Publicación
-
-Es un sitio estático. Se puede publicar con GitHub Pages desde la rama principal, carpeta raíz.
+La foto sale en la ficha junto a los ingredientes (en el móvil, debajo del título). Al imprimir no aparece.
